@@ -3,5 +3,15 @@
 Utility functions and helpers for the Streamlined NANDA Adapter
 """
 
-# Placeholder for future utilities
-__all__ = []
+from .rate_limiter import RateLimiter, RateLimitError
+from .event_bus import EventBus, EventConnector, NATSConnector, WebhookConnector, event_bus
+
+__all__ = [
+    "RateLimiter",
+    "RateLimitError",
+    "EventBus",
+    "EventConnector",
+    "NATSConnector",
+    "WebhookConnector",
+    "event_bus",
+]

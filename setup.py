@@ -17,7 +17,8 @@ def read_requirements():
         "mcp",
         "python-dotenv",
         "flask-cors",
-        "psutil"  # For system monitoring
+        "psutil",  # For system monitoring
+        "httpx"    # For async HTTP in event bus webhooks
     ]
     return requirements
 
@@ -46,6 +47,7 @@ setup(
     extras_require={
         "dev": ["pytest", "pytest-asyncio", "black", "flake8"],
         "monitoring": ["prometheus-client", "grafana-api"],
+        "events": ["nats-py"],  # Optional NATS connector for event bus
     },
     entry_points={
         "console_scripts": [
